@@ -1,0 +1,27 @@
+
+============================================================
+  ANOMALY DETECTION SUMMARY REPORT
+============================================================
+
+  Total log entries analyzed   : 500
+  Total anomalies detected     : 53
+  Anomaly rate                 : 10.6%
+
+  ── Thresholds (mean + 2σ) ─────────────────────────────
+  CPU    : mean=50.27  σ=18.99  → threshold=88.26
+  Memory : mean=59.0  σ=14.17  → threshold=87.34
+
+  ── Breakdown ──────────────────────────────────────────
+  CPU-only anomalies           : 43
+  Memory-only anomalies        : 28
+  Affected servers             : srv-001, srv-002, srv-003, srv-004, srv-005, srv-006, srv-007, srv-008, srv-009, srv-010
+
+  ── Error codes in anomaly window ─────────────────────
+                 ERR_OOM : 13
+        ERR_CONN_REFUSED : 11
+             ERR_TIMEOUT : 11
+        ERR_CPU_THROTTLE : 9
+            WARN_DISK_IO : 5
+                      OK : 4
+
+============================================================
